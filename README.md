@@ -4,10 +4,10 @@ Online sign-up for church events: your own questions, seat limits that hold, a w
 
 This repository is the **Event Registration** edition of [Church4Christ](https://github.com/leveo/church4christ), an open-source
 church management system and website. It contains no separate code: the quick start below
-installs Church4Christ v1.7.0 with only the Event Registration features switched on (Registration).
+installs Church4Christ v1.9.0 with only the Event Registration features switched on (Registration).
 Everything else stays off until you turn it on.
 
-**[Try the live demo](https://demo.church4christ.org/en/sandbox)** · [Main repository](https://github.com/leveo/church4christ) · [Setup guide](https://github.com/leveo/church4christ/blob/v1.7.0/docs/setup.md)
+**[Try the live demo](https://demo.church4christ.org/en/sandbox)** · [Main repository](https://github.com/leveo/church4christ) · [Setup guide](https://github.com/leveo/church4christ/blob/v1.9.0/docs/setup.md)
 
 ## What you get
 
@@ -23,13 +23,13 @@ Everything else stays off until you turn it on.
 
 ## Screenshots
 
-![The public list of events, each marked Free](https://raw.githubusercontent.com/leveo/church4christ/v1.7.0/docs/images/registration/public-list.png)
+![The public list of events, each marked Free](https://raw.githubusercontent.com/leveo/church4christ/v1.9.0/docs/images/registration/public-list.png)
 
-![A sign-up form for a family, with seats left and the event's own questions](https://raw.githubusercontent.com/leveo/church4christ/v1.7.0/docs/images/registration/party-form.png)
+![A sign-up form for a family, with seats left and the event's own questions](https://raw.githubusercontent.com/leveo/church4christ/v1.9.0/docs/images/registration/party-form.png)
 
-![The form builder, with a question shown only when an earlier answer fits](https://raw.githubusercontent.com/leveo/church4christ/v1.7.0/docs/images/registration/builder-questions.png)
+![The form builder, with a question shown only when an earlier answer fits](https://raw.githubusercontent.com/leveo/church4christ/v1.9.0/docs/images/registration/builder-questions.png)
 
-![An event's back office: seats, waitlist, check-ins, answer tallies, and the roster](https://raw.githubusercontent.com/leveo/church4christ/v1.7.0/docs/images/registration/backoffice-overview.png)
+![An event's back office: seats, waitlist, check-ins, answer tallies, and the roster](https://raw.githubusercontent.com/leveo/church4christ/v1.9.0/docs/images/registration/backoffice-overview.png)
 
 ## Try the live demo
 
@@ -37,11 +37,11 @@ Open the [public sandbox](https://demo.church4christ.org/en/sandbox). Open **Reg
 
 ## Quick start
 
-You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 22.22.1 or newer.
+You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 26.14.0 or newer.
 These commands work in macOS and Linux terminals and in Windows PowerShell.
 
 ```bash
-git clone --depth 1 --branch v1.7.0 https://github.com/leveo/church4christ.git my-church
+git clone --depth 1 --branch v1.9.0 https://github.com/leveo/church4christ.git my-church
 cd my-church
 npm ci
 npm run onboard -- --preset event-registration
@@ -74,14 +74,14 @@ computer, sign-in links print to the terminal instead of being emailed.
 This is the complete Church4Christ codebase with a focused starting point. When you are
 ready, an administrator can turn on more features (sermons, events, volunteers, groups,
 check-in, and more) in **Settings → Modules**, without reinstalling. Upgrades follow the
-main repository's [upgrade guide](https://github.com/leveo/church4christ/blob/v1.7.0/docs/upgrade.md).
+main repository's [upgrade guide](https://github.com/leveo/church4christ/blob/v1.9.0/docs/upgrade.md).
 
 ## Learn more
 
-- [Event registration](https://github.com/leveo/church4christ/blob/v1.7.0/docs/features/registration.md)
-- [Rooms, tables, and small groups (optional add-on)](https://github.com/leveo/church4christ/blob/v1.7.0/docs/features/event-logistics.md)
-- [Supabase and Stripe for paid events](https://github.com/leveo/church4christ/blob/v1.7.0/docs/supabase-setup.md)
-- [Putting it online with Cloudflare](https://github.com/leveo/church4christ/blob/v1.7.0/docs/setup.md)
+- [Event registration](https://github.com/leveo/church4christ/blob/v1.9.0/docs/features/registration.md)
+- [Rooms, tables, and small groups (optional add-on)](https://github.com/leveo/church4christ/blob/v1.9.0/docs/features/event-logistics.md)
+- [Supabase and Stripe for paid events](https://github.com/leveo/church4christ/blob/v1.9.0/docs/supabase-setup.md)
+- [Putting it online with Cloudflare](https://github.com/leveo/church4christ/blob/v1.9.0/docs/setup.md)
 
 ## 中文简介
 
@@ -99,7 +99,7 @@ main repository's [upgrade guide](https://github.com/leveo/church4christ/blob/v1
 - 支持 12 种界面语言（含中英文）。
 
 本仓库是 [Church4Christ](https://github.com/leveo/church4christ) 的单一功能版本，不包含另外的代码。按上面的快速开始安装后，
-得到的是完整的 Church4Christ v1.7.0，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
+得到的是完整的 Church4Christ v1.9.0，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
 
 ## Questions and issues
 
