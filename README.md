@@ -12,21 +12,21 @@
 <p align="center">
   <a href="https://demo.church4christ.org/en/sandbox"><b>Live demo</b></a> ·
   <a href="https://github.com/EquipWorks/church4christ">Church4Christ</a> ·
-  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/setup.md">Setup guide</a> ·
+  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/setup.md">Setup guide</a> ·
   <a href="#中文简介">中文简介</a> ·
   <a href="https://equipworks.org">EquipWorks</a>
 </p>
 
-[![Release](https://img.shields.io/badge/release-v1.9.1-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.1)
+[![Release](https://img.shields.io/badge/release-v1.9.2-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.2)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-317c67?labelColor=143c35)](LICENSE)
-[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/i18n.md)
+[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/i18n.md)
 [![Runs on Cloudflare Workers](https://img.shields.io/badge/runs%20on-Cloudflare%20Workers-416889?labelColor=143c35)](https://workers.cloudflare.com/)
 
 **Online sign-up for church events: your own questions, seat limits that hold, a waitlist, confirmation emails with a QR code, and a check-in desk on a phone at the door.**
 
 This repository is the **Event Registration** edition of [Church4Christ](https://github.com/EquipWorks/church4christ), an open-source
 church management system and website. It contains no separate code: the quick start below
-installs Church4Christ v1.9.1 with only the Event Registration features switched on (Registration).
+installs Church4Christ v1.9.2 with only the Event Registration features switched on (Registration).
 Everything else stays off until you turn it on.
 
 ## What you get
@@ -43,13 +43,13 @@ Everything else stays off until you turn it on.
 
 ## Screenshots
 
-![The public list of events, each marked Free](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/registration/public-list.png)
+![The public list of events, each marked Free](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/registration/public-list.png)
 
-![A sign-up form for a family, with seats left and the event's own questions](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/registration/party-form.png)
+![A sign-up form for a family, with seats left and the event's own questions](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/registration/party-form.png)
 
-![The form builder, with a question shown only when an earlier answer fits](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/registration/builder-questions.png)
+![The form builder, with a question shown only when an earlier answer fits](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/registration/builder-questions.png)
 
-![An event's back office: seats, waitlist, check-ins, answer tallies, and the roster](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/registration/backoffice-overview.png)
+![An event's back office: seats, waitlist, check-ins, answer tallies, and the roster](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/registration/backoffice-overview.png)
 
 ## Try the live demo
 
@@ -61,7 +61,7 @@ You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 26.14.0 
 These commands work in macOS and Linux terminals and in Windows PowerShell.
 
 ```bash
-git clone --depth 1 --branch v1.9.1 https://github.com/EquipWorks/church4christ.git my-church
+git clone --depth 1 --branch v1.9.2 https://github.com/EquipWorks/church4christ.git my-church
 cd my-church
 npm ci
 npm run onboard -- --preset event-registration
@@ -94,14 +94,14 @@ computer, sign-in links print to the terminal instead of being emailed.
 This is the complete Church4Christ codebase with a focused starting point. When you are
 ready, an administrator can turn on more features (sermons, events, volunteers, groups,
 check-in, and more) in **Settings → Modules**, without reinstalling. Upgrades follow the
-main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/upgrade.md).
+main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/upgrade.md).
 
 ## Learn more
 
-- [Event registration](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/features/registration.md)
-- [Rooms, tables, and small groups (optional add-on)](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/features/event-logistics.md)
-- [Supabase and Stripe for paid events](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/supabase-setup.md)
-- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/setup.md)
+- [Event registration](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/features/registration.md)
+- [Rooms, tables, and small groups (optional add-on)](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/features/event-logistics.md)
+- [Supabase and Stripe for paid events](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/supabase-setup.md)
+- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/setup.md)
 
 ## 中文简介
 
@@ -119,7 +119,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 支持 12 种界面语言（含中英文）。
 
 本仓库是 [Church4Christ](https://github.com/EquipWorks/church4christ) 的单一功能版本，不包含另外的代码。按上面的快速开始安装后，
-得到的是完整的 Church4Christ v1.9.1，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
+得到的是完整的 Church4Christ v1.9.2，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
 
 Church4Christ 是 [EquipWorks](https://equipworks.org/cn) 的项目。EquipWorks 是一个以 AI 为原生开发方式的基督教技术事工，目前仍处于组织筹建阶段。
 
